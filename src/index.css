@@ -58,3 +58,13 @@ footer {
   display: grid;
   place-content: center;
 }
+
+section{
+
+  width: 50%;
+  height: 100%;
+  border : 1px solid rebeccapurple;
+  text-align: center;
+  margin:auto;
+  
+}

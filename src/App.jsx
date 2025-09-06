@@ -1,11 +1,19 @@
-import {Fragment} from "react"
+import {createContext, Fragment, useState} from "react"
 import Header from "./Components/Header"
 import Footer from "./Components/Footer"
 import Content  from "./Components/Content"
 
 //let author = "sowmiya"
+export let UserContext = createContext()
+    console.log(UserContext)
 
 function App() {
+
+    //CONTEXT API
+
+    let [user, setUser] = useState({uName :  "Sowmiya" , age : 32 , email : "abc@gmail.com"})
+   
+    //
    return (
    /* <Fragment>
    
@@ -16,13 +24,13 @@ function App() {
       <h2 style= {{backgroundColor : "red" , color: "white"}}>Welcome to my page</h2>
 
     </Fragment>   */  
-
-
+    <UserContext.Provider value={{user}}>
     <div className="App">
       <Header/>
       <Content/>
       <Footer/>
    </div>
+   </UserContext.Provider>
 
   )
 }
