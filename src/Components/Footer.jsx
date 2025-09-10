@@ -19,7 +19,7 @@ let date = new Date()
                       ( {user} )=>{
                         return(
 
-                            <h1>{ user.uName} - { date.getFullYear()} </h1>
+                            <h3>{ user.uName} - { date.getFullYear()} </h3>
                         )  
                       }
                     }

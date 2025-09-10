@@ -13,7 +13,7 @@ function App() {
 
     let [user, setUser] = useState({uName :  "Sowmiya" , age : 32 , email : "abc@gmail.com"})
    
-    
+
     //
    return (
    /* <Fragment>
@@ -24,7 +24,8 @@ function App() {
       <p>{author}</p>
       <h2 style= {{backgroundColor : "red" , color: "white"}}>Welcome to my page</h2>
 
-    </Fragment>   */  
+    </Fragment>   */ 
+    /* USING COMPONENT PROVIDER */ 
     <UserContext.Provider value={{user}}>
     <div className="App">
       <Header/>

@@ -66,5 +66,19 @@ section{
   border : 1px solid rebeccapurple;
   text-align: center;
   margin:auto;
-  
+}
+
+main ul{
+  list-style: none;
+}
+
+main .clsItem svg{
+  color: rgb(77, 77, 204);
+  outline: none;
+  cursor: pointer;
+}
+
+main .clsItem svg:hover{
+  color: rgb(228, 20, 20);
+
 }
